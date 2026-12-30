@@ -1,5 +1,7 @@
 # Configuration files
 .env
+.env.*
+config.json
 
 # Logs
 logs/
